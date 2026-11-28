@@ -24,9 +24,9 @@ set_num_threads(4)
  
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_2986.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4728_k95_loto_plus_1742.csv"),
+    Path("/data/loto7_4728_k95.csv"),
+    Path("/data/loto7_4728_k95_loto_2986.csv"),
+    Path("/data/loto7_4728_k95_loto_plus_1742.csv"),
 )
 
 
@@ -1178,7 +1178,7 @@ Ucenje modela za test.
 Test NLL: 16.548879
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: maksimum preko konveksnih omotaca.
-NEXT: [1, 4, 6, 21, 25, 28, 29]
+NEXT: [1, x, 6, y, 25, z, 29]
 
 CSV: loto7_4728_k95_loto_2986.csv
 Ucenje geometrije: metrika=0.5.
@@ -1192,7 +1192,7 @@ Ucenje modela za test.
 Test NLL: 16.549206
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: maksimum preko konveksnih omotaca.
-NEXT: [4, 11, 23, 26, 30, 34, 39]
+NEXT: [4, x, 23, y, 30, z, 39]
 
 CSV: loto7_4728_k95_loto_plus_1742.csv
 Ucenje geometrije: metrika=0.5.
@@ -1206,7 +1206,7 @@ Ucenje modela za test.
 Test NLL: 16.549406
 Zavrsno ucenje: svi istorijski prelazi.
 NEXT: maksimum preko konveksnih omotaca.
-NEXT: [4, 6, 11, 25, 28, 29, 33]
+NEXT: [4, x, 11, y, 28, z, 33]
 """
 
 
